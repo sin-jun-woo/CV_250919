@@ -1,0 +1,115 @@
+/* body 태그에 적용될 스타일입니다. 페이지 전체의 기본 글꼴, 레이아웃 등을 설정합니다. */
+body {
+  /* 기본 글자 크기를 16px로 설정합니다. */
+  font-size: 16px;
+  /* 줄 높이를 글자 크기의 1.5배로 설정하여 가독성을 높입니다. */
+  line-height: 1.5;
+  /* 글자 간격을 -0.05rem으로 설정하여 글자들이 약간 더 가깝게 보이도록 합니다. */
+  letter-spacing: -0.05rem;
+  /* 자식 요소들을 Flexbox 레이아웃으로 배치합니다. */
+  display: flex;
+  /* 자식 요소들을 세로(위에서 아래로)로 정렬합니다. */
+  flex-direction: column;
+  /* 주축(세로) 방향으로 자식 요소들을 가운데 정렬합니다. */
+  justify-content: center;
+  /* 교차축(가로) 방향으로 자식 요소들을 가운데 정렬합니다. */
+  align-items: center;
+  /* 모든 방향에 1rem의 안쪽 여백을 줍니다. */
+  padding: 1rem;
+}
+
+/* section 태그에 적용될 스타일입니다. 여기서는 설문조사 전체를 감싸는 영역입니다. */
+section {
+  /* 콘텐츠의 너비에 맞게 요소의 너비를 설정합니다. */
+  width: fit-content;
+}
+
+/* fieldset 태그에 적용될 스타일입니다. 폼 요소들을 그룹화하는 데 사용됩니다. */
+fieldset {
+  /* 부모 요소(section)를 기준으로 위치를 잡을 수 있도록 설정합니다. */
+  position: relative;
+  /* 배경색을 흰색으로 설정합니다. */
+  background-color: white;
+  /* 기본 테두리를 제거합니다. */
+  border: 0;
+}
+
+/* fieldset 내부의 legend 태그에 적용될 스타일입니다. fieldset의 제목 역할을 합니다. */
+fieldset legend {
+  /* 글자색을 흰색으로 설정합니다. */
+  color: white;
+  /* 배경색을 어두운 회색(#5a4842)으로 설정합니다. */
+  background: #5a4842;
+  /* 기본 테두리를 제거합니다. */
+  border: 0;
+  /* 모서리를 0.25rem만큼 둥글게 만듭니다. */
+  border-radius: 0.25rem;
+  /* 위아래 0.1rem, 좌우 0.5rem의 안쪽 여백을 줍니다. */
+  padding: 0.1rem 0.5rem;
+  /* 텍스트를 가운데 정렬합니다. */
+  text-align: center;
+  /* 글자 크기를 1.15rem으로 설정합니다. */
+  font-size: 1.15rem;
+}
+
+/* fieldset 내부의 type이 "text"인 input 태그에 적용될 스타일입니다. */
+fieldset input[type="text"] {
+  /* 기본 테두리를 제거합니다. */
+  border: 0;
+  /* 아래쪽에 1px 두께의 단색 테두리를 설정합니다. */
+  border-bottom: 1px solid #575757;
+  /* 배경색을 연한 회색(#ececec)으로 설정합니다. */
+  background: #ececec;
+  /* 모서리를 0.25rem만큼 둥글게 만듭니다. */
+  border-radius: 0.25rem;
+  /* 최대 너비를 5rem으로 설정합니다. */
+  max-width: 5rem;
+  /* 왼쪽에 0.25rem의 바깥쪽 여백을 줍니다. */
+  margin-left: 0.25rem;
+}
+
+/* id가 "answer"인 div 태그에 적용될 스타일입니다. 답변이 표시되는 영역입니다. */
+#answer {
+  /* 글자를 굵게 표시합니다. */
+  font-weight: bold;
+  /* 배경색을 연한 회색(#eaeaea)으로 설정합니다. */
+  background: #eaeaea;
+  /* 콘텐츠의 너비에 맞게 요소의 너비를 설정합니다. */
+  width: fit-content;
+  /* 기본 테두리를 제거합니다. */
+  border: 0;
+  /* 모서리를 매우 둥글게 만들어 알약 모양으로 만듭니다. */
+  border-radius: 9999px;
+  /* 왼쪽 아래 모서리만 둥글지 않게 만듭니다. */
+  border-bottom-left-radius: 0;
+  /* 위아래 0.25rem, 좌우 0.5rem의 안쪽 여백을 줍니다. */
+  padding: 0.25rem 0.5rem;
+  /* 모든 방향에 0.75rem의 바깥쪽 여백을 줍니다. */
+  margin: 0.75rem;
+}
+
+/* h1 태그에 적용될 스타일입니다. 페이지의 주요 제목입니다. */
+h1 {
+  /* 자식 요소(::after)를 기준으로 위치를 잡을 수 있도록 설정합니다. */
+  position: relative;
+}
+
+/* h1 태그 뒤에 가상 요소(::after)를 추가하여 스타일을 적용합니다. */
+h1::after {
+  /* 가상 요소가 화면에 표시되려면 content 속성이 반드시 필요합니다. (빈 문자열) */
+  content: "";
+  /* 부모 요소(h1)를 기준으로 위치를 잡습니다. */
+  position: absolute;
+  /* 아래쪽에서 0.5rem 떨어진 곳에 배치합니다. */
+  bottom: 0.5rem;
+  /* 왼쪽에서 0.5rem 떨어진 곳에 배치합니다. */
+  left: 0.5rem;
+  /* 다른 요소들 뒤에 위치하도록 z-index를 -1로 설정합니다. */
+  z-index: -1;
+  /* 너비를 부모 요소 너비의 90%로 설정합니다. */
+  width: 90%;
+  /* 높이를 1rem으로 설정합니다. */
+  height: 1rem;
+  /* 배경색을 밝은 노란색(#ffff81)으로 설정합니다. */
+  background-color: #ffff81;
+}

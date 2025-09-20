@@ -1,0 +1,36 @@
+<!-- HTML5 문서 유형임을 선언합니다. -->
+<!DOCTYPE html>
+<!-- <html>은 HTML 문서의 최상위 요소입니다. lang="en"은 이 문서의 주 언어가 영어임을 명시합니다. -->
+<html lang="en">
+  <head>
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트 설정을 통해 모바일 기기 등 다양한 화면 크기에서 페이지가 적절하게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭에 표시될 문서의 제목을 설정합니다. -->
+    <title>Document</title>
+    <!-- 외부 CSS 파일(style2.css)을 연결하여 페이지의 스타일을 적용합니다. -->
+    <link rel="stylesheet" href="./style2.css" />
+  </head>
+  <body>
+    <!-- 'container' 클래스를 가진 div로 페이지의 주요 콘텐츠를 감쌉니다. -->
+    <div class="container">
+      <!-- <h1>은 페이지의 가장 중요한 제목을 나타냅니다. -->
+      <h1>코밸대 검색 엔진</h1>
+      <!-- 'search-container' 클래스를 가진 div로 검색 입력창을 감싸 그룹화합니다. -->
+      <div class="search-container">
+        <!-- 사용자가 검색어를 입력할 수 있는 텍스트 입력 필드입니다. -->
+        <input
+          type="text"
+          id="filterInput"
+          placeholder="검색어를 입력하세요"
+          oninput="filterList()"
+        />
+      </div>
+      <!-- JavaScript를 통해 필터링된 검색 결과(<li>)가 동적으로 추가될 순서 없는 리스트(<ul>)입니다. -->
+      <ul id="list"></ul>
+    </div>
+    <!-- 외부 JavaScript 파일(app2.js)을 연결합니다. HTML 문서가 모두 로드된 후 스크립트가 실행되도록 body 끝에 위치시킵니다. -->
+    <script src="./app2.js"></script>
+  </body>
+</html>

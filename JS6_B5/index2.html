@@ -1,0 +1,44 @@
+<!-- HTML5 문서 유형임을 선언합니다. -->
+<!DOCTYPE html>
+<!-- <html>은 HTML 문서의 최상위 요소입니다. lang="en"은 이 문서의 주 언어가 영어임을 명시합니다. -->
+<html lang="en">
+  <!-- <head> 태그는 문서의 메타데이터(제목, 스타일시트, 스크립트 등)를 담는 부분입니다. -->
+  <head>
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트 설정을 통해 모바일 기기 등 다양한 화면 크기에서 페이지가 적절하게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭에 표시될 문서의 제목을 설정합니다. -->
+    <title>Document</title>
+    <!-- normalize.css를 CDN을 통해 연결하여 브라우저마다 다른 기본 스타일을 초기화하고 일관성을 유지합니다. -->
+    <link
+      rel="stylesheet"
+      href="https://storage.googleapis.com/codingvalley/src/WPH_B5-2_normalize.css"
+    />
+    <!-- 이 페이지에 적용할 사용자 정의 스타일시트(style2.css)를 연결합니다. -->
+    <link rel="stylesheet" href="./style2.css" />
+  </head>
+  <!-- <body> 태그는 웹페이지에 실제로 표시되는 모든 콘텐츠를 담는 부분입니다. -->
+  <body>
+    <!-- <h1>은 페이지의 가장 중요한 제목을 나타냅니다. -->
+    <h1>호석이의 웹페이지</h1>
+    <!-- <section>은 페이지의 한 구획을 나타내는 시맨틱 태그입니다. 여기서는 '자기 소개' 부분을 그룹화합니다. -->
+    <section>
+      <!-- <h2>는 섹션의 제목을 나타냅니다. -->
+      <h2>자기 소개</h2>
+      <!-- <p>는 단락(paragraph)을 나타내는 태그입니다. -->
+      <p>안녕 나는 호석이야! 나는 엄마 아빠와 함께 살고 남동생이 한명 있어.</p>
+      <p>나는 축구를 좋아하고 태권도도 좋아해. 가장 좋아하는 과목은 영어야!</p>
+      <p>
+        나의 가장 친한 친구들은
+        <!-- <span>은 문장 내의 특정 부분을 묶기 위해 사용되는 인라인(inline) 요소입니다. -->
+        <!-- id="easter-egg"는 이 <span> 요소를 JavaScript에서 쉽게 선택하고 조작하기 위한 고유한 식별자입니다. -->
+        <span id="easter-egg">정운이, 여진이, 도윤이, 하진이</span>야!
+      </p>
+      <p>즐거운 하루 보내!</p>
+    </section>
+
+    <!-- 외부 JavaScript 파일(app2.js)을 연결합니다. <body> 끝에 위치시켜 HTML이 모두 로드된 후 스크립트가 실행되도록 합니다. -->
+    <script src="./app2.js"></script>
+  </body>
+</html>

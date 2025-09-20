@@ -1,0 +1,61 @@
+<!-- HTML5 문서 유형임을 선언합니다. -->
+<!DOCTYPE html>
+<!-- <html>은 HTML 문서의 최상위 요소입니다. lang="en"은 이 문서의 주 언어가 영어임을 명시합니다. -->
+<html lang="en">
+  <head>
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트 설정을 통해 모바일 기기 등 다양한 화면 크기에서 페이지가 적절하게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭에 표시될 문서의 제목을 설정합니다. -->
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://storage.googleapis.com/codingvalley/src/WPH_B5-3_normalize.css"
+    />
+    <!-- 외부 CSS 파일(style3.css)을 연결하여 페이지의 스타일을 적용합니다. -->
+    <link rel="stylesheet" href="./style3.css" />
+  </head>
+  <body>
+    <!-- <fieldset>은 폼(form)의 관련 요소들을 그룹화합니다. 'postit' 클래스는 CSS에서 포스트잇 모양 스타일을 적용하기 위해 사용됩니다. -->
+    <fieldset class="postit">
+      <!-- <legend>는 fieldset 그룹의 제목을 나타냅니다. -->
+      <legend>윤지의 장보기 리스트</legend>
+      <!-- 진행률을 표시하는 컨테이너입니다. id와 class는 각각 JavaScript와 CSS에서 이 요소를 제어하기 위해 사용됩니다. -->
+      <div id="progress" class="progress">
+        <!-- <span id="done">: JavaScript로 완료된 항목 수를 업데이트할 부분입니다. -->
+        <span id="done">0</span>/<span id="all"
+          ><!-- <span id="all">: JavaScript로 전체 항목 수를 업데이트할 부분입니다. --></span
+        >
+      </div>
+      <!-- 'item-wrap' 클래스를 가진 <div>는 각 체크박스 항목(input + label)을 감싸는 역할을 합니다. -->
+      <div class="item-wrap">
+        <!-- type="checkbox"는 체크박스를 만듭니다. 'item' 클래스는 모든 항목을 한번에 선택하기 위해, 'id'는 label과 연결하기 위해 사용됩니다. -->
+        <input type="checkbox" class="item" id="milk" name="우유" />
+        <!-- <label>은 입력 필드에 대한 설명입니다. for="milk"는 id가 "milk"인 input과 연결되어, 라벨을 클릭해도 체크박스가 선택됩니다. -->
+        <label for="milk">우유</label>
+      </div>
+      <!-- '당근' 항목입니다. -->
+      <div class="item-wrap">
+        <input type="checkbox" class="item" id="carrot" name="당근" />
+        <label for="carrot">당근</label>
+      </div>
+      <!-- '계란' 항목입니다. -->
+      <div class="item-wrap">
+        <input type="checkbox" class="item" id="egg" name="계란" />
+        <label for="egg">계란</label>
+      </div>
+      <!-- '케찹' 항목입니다. -->
+      <div class="item-wrap">
+        <input type="checkbox" class="item" id="ketchup" name="케찹" />
+        <label for="ketchup">케찹</label>
+      </div>
+    </fieldset>
+    <!-- <p>는 문단을 나타냅니다. id="home"은 JavaScript가 모든 항목이 체크되었을 때 "집에 가자!"와 같은 메시지를 표시하기 위해 사용됩니다. -->
+    <p id="home"></p>
+
+    <!-- 외부 JavaScript 파일(app3.js)을 연결합니다. 체크박스 클릭 시 진행률을 업데이트하는 등의 동적인 기능을 담당합니다. -->
+    <!-- <body> 끝에 위치시켜 HTML 문서가 모두 로드된 후 스크립트가 실행되도록 합니다. -->
+    <script src="./app3.js"></script>
+  </body>
+</html>

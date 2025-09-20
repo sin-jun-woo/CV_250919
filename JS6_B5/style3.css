@@ -1,0 +1,137 @@
+/* body 태그에 적용될 스타일입니다. 페이지 전체의 기본 글꼴, 레이아웃, 배경 등을 설정합니다. */
+body {
+  /* 기본 글자 크기를 16px로 설정합니다. */
+  font-size: 16px;
+  /* 줄 높이를 글자 크기의 1.5배로 설정하여 가독성을 높입니다. */
+  line-height: 1.5;
+  /* 글자 간격을 -0.05rem으로 설정하여 글자들이 약간 더 가깝게 보이도록 합니다. */
+  letter-spacing: -0.05rem;
+  /* 자식 요소들을 Flexbox 레이아웃으로 배치합니다. */
+  display: flex;
+  /* 자식 요소들을 세로(위에서 아래로)로 정렬합니다. */
+  flex-direction: column;
+  /* 주축(세로) 방향으로 자식 요소들을 가운데 정렬합니다. */
+  justify-content: center;
+  /* 교차축(가로) 방향으로 자식 요소들을 가운데 정렬합니다. */
+  align-items: center;
+  /* 모든 방향에 1rem의 안쪽 여백을 줍니다. */
+  padding: 1rem;
+  /* 페이지 배경색을 연한 회색(#f7f7f7)으로 설정합니다. */
+  background: #f7f7f7;
+}
+
+/* fieldset 태그에 적용될 기본 스타일입니다. */
+fieldset {
+  /* 자식 요소(예: .progress)를 절대 위치로 배치하기 위한 기준점으로 설정합니다. */
+  position: relative;
+  /* 위아래 0.7rem, 좌우 1.25rem의 안쪽 여백을 줍니다. */
+  padding: 0.7rem 1.25rem;
+  /* 기본 배경색을 흰색으로 설정합니다. */
+  background-color: white;
+  /* 기본 테두리를 제거합니다. */
+  border: 0;
+  /* 모서리를 0.5rem만큼 둥글게 만듭니다. */
+  border-radius: 0.5rem;
+}
+
+/* 'postit' 클래스를 가진 fieldset에만 적용될 스타일입니다. (포스트잇 모양) */
+fieldset.postit {
+  /* 배경색을 포스트잇과 유사한 노란색(#fff5a0)으로 설정합니다. */
+  background-color: #fff5a0;
+  /* 최대 너비를 12.5rem(약 200px)으로 제한합니다. */
+  max-width: 12.5rem;
+  /* 너비를 부모 요소의 100%로 설정하되, max-width를 넘지 않습니다. */
+  width: 100%;
+  /* 그림자 효과를 주어 입체감을 더합니다. (x-offset, y-offset, blur, color) */
+  box-shadow: 0 0 0.5rem #5a484242;
+}
+
+/* fieldset 내부의 legend 태그(제목)에 적용될 스타일입니다. */
+fieldset legend {
+  /* 글자색을 흰색으로 설정합니다. */
+  color: white;
+  /* 배경색을 어두운 갈색(#5a4842)으로 설정합니다. */
+  background: #5a4842;
+  /* 기본 테두리를 제거합니다. */
+  border: 0;
+  /* 모서리를 0.25rem만큼 둥글게 만듭니다. */
+  border-radius: 0.25rem;
+  /* 위아래 0.1rem, 좌우 0.5rem의 안쪽 여백을 줍니다. */
+  padding: 0.1rem 0.5rem;
+  /* 텍스트를 가운데 정렬합니다. */
+  text-align: center;
+  /* 글자 크기를 1.15rem으로 설정합니다. */
+  font-size: 1.15rem;
+}
+
+/* fieldset 내부의 'item-wrap' 클래스를 가진 div(각 항목)에 적용될 스타일입니다. */
+fieldset .item-wrap {
+  /* 가상 요소(::before)를 절대 위치로 배치하기 위한 기준점으로 설정합니다. */
+  position: relative;
+  /* 너비를 100%로 설정합니다. */
+  width: 100%;
+  /* 높이를 100%로 설정합니다. */
+  height: 100%;
+  /* 위아래로 0.5rem의 바깥쪽 여백을 줍니다. */
+  margin: 0.5rem 0;
+}
+
+/* 'item-wrap' 요소 앞에 가상 요소를 추가하여 밑줄 효과를 만듭니다. */
+fieldset .item-wrap::before {
+  /* 가상 요소가 화면에 표시되려면 content 속성이 반드시 필요합니다. (내용은 없음) */
+  content: "";
+  /* 너비를 부모 요소의 100%로 설정합니다. */
+  width: 100%;
+  /* 요소를 블록 레벨로 만들어 너비와 위치 속성을 적용할 수 있게 합니다. */
+  display: block;
+  /* 부모 요소(.item-wrap)를 기준으로 위치를 잡습니다. */
+  position: absolute;
+  /* 부모 요소의 맨 아래에 배치합니다. */
+  bottom: 0;
+  /* 아래쪽에 1px 두께의 검은색 실선 테두리를 추가하여 밑줄처럼 보이게 합니다. */
+  border-bottom: 1px solid #000;
+}
+
+/* fieldset 내부의 'progress' 클래스를 가진 div(진행률 표시)에 적용될 스타일입니다. */
+fieldset .progress {
+  /* 요소를 오른쪽으로 띄웁니다. (position: absolute 사용 시 불필요할 수 있습니다.) */
+  float: right;
+  /* 다른 요소들 위에 표시되도록 z-index를 설정합니다. */
+  z-index: 1;
+  /* 부모 요소(fieldset)를 기준으로 위치를 잡습니다. */
+  position: absolute;
+  /* 배경색을 거의 흰색으로 설정합니다. */
+  background: #fdfdfd;
+  /* 위아래 0.2rem, 좌우 0.5rem의 안쪽 여백을 줍니다. */
+  padding: 0.2rem 0.5rem;
+  /* 기본 테두리를 제거합니다. */
+  border: 0;
+  /* 왼쪽 위, 왼쪽 아래 모서리만 둥글게 만듭니다. */
+  border-radius: 0.25rem 0 0 0.25rem;
+  /* 부모 요소의 위쪽 경계보다 0.1rem 위로 이동합니다. */
+  top: -0.1rem;
+  /* 부모 요소의 오른쪽 경계보다 1rem 오른쪽으로 이동하여 튀어나온 효과를 줍니다. */
+  right: -1rem;
+}
+
+/* 'progress' 요소 뒤에 가상 요소를 추가하여 색상 탭 효과를 만듭니다. */
+fieldset .progress::after {
+  /* 가상 요소가 화면에 표시되려면 content 속성이 필요합니다. */
+  content: "";
+  /* 높이를 부모 요소의 100%로 설정합니다. */
+  height: 100%;
+  /* 요소를 블록 레벨로 만듭니다. */
+  display: block;
+  /* 부모 요소(.progress)를 기준으로 위치를 잡습니다. */
+  position: absolute;
+  /* 부모 요소의 맨 위에 배치합니다. */
+  top: 0;
+  /* 부모 요소의 맨 오른쪽에 배치합니다. */
+  right: 0;
+  /* 오른쪽에 0.25rem 두께의 녹색 테두리를 추가하여 탭처럼 보이게 합니다. */
+  border-right: 0.25rem solid #009688;
+  /* 오른쪽 위 모서리를 둥글게 만듭니다. */
+  border-top-right-radius: 0.25rem;
+  /* 오른쪽 아래 모서리를 둥글게 만듭니다. */
+  border-bottom-right-radius: 0.25rem;
+}

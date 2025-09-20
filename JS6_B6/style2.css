@@ -1,0 +1,95 @@
+/* body 태그에 적용될 스타일입니다. 페이지 전체의 기본 글꼴, 여백, 배경색 등을 설정합니다. */
+body {
+  /* 기본 글꼴을 Arial로, 없을 경우 sans-serif 계열 폰트로 설정합니다. */
+  font-family: "Arial", sans-serif;
+  /* 브라우저가 기본적으로 적용하는 body의 바깥쪽 여백을 제거합니다. */
+  margin: 0;
+  /* 브라우저가 기본적으로 적용하는 body의 안쪽 여백을 제거합니다. */
+  padding: 0;
+  /* 페이지 배경색을 연한 회색(#f3f3f3)으로 설정합니다. */
+  background-color: #f3f3f3;
+  /* 기본 글자색을 어두운 회색(#333)으로 설정합니다. */
+  color: #333;
+  /* body의 높이를 700px로 고정합니다. */
+  height: 700px;
+}
+
+/* 'container' 클래스를 가진 요소(메인 콘텐츠 영역)의 스타일입니다. */
+.container {
+  /* 너비를 부모 요소(body)의 80%로 설정합니다. */
+  width: 80%;
+  /* 위아래 20px, 좌우 자동으로 바깥쪽 여백을 주어 수평 중앙에 배치합니다. */
+  margin: 20px auto;
+  /* 모든 방향에 20px의 안쪽 여백을 줍니다. */
+  padding: 20px;
+  /* 배경색을 흰색(#fff)으로 설정합니다. */
+  background-color: #fff;
+  /* 모서리를 10px만큼 둥글게 만듭니다. */
+  border-radius: 10px;
+  /* 그림자 효과를 주어 입체감을 더합니다. (x-offset, y-offset, blur, color) */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* h1 태그(페이지 제목)에 적용될 스타일입니다. */
+h1 {
+  /* 텍스트를 가운데 정렬합니다. */
+  text-align: center;
+}
+
+/* 'search-container' 클래스를 가진 요소(검색창을 감싸는 div)의 스타일입니다. */
+.search-container {
+  /* 자식 요소(input)를 Flexbox 레이아웃으로 배치합니다. */
+  display: flex;
+  /* 교차축(세로) 방향으로 자식 요소를 가운데 정렬합니다. */
+  align-items: center;
+  /* 주축(가로) 방향으로 자식 요소를 가운데 정렬합니다. */
+  justify-content: center;
+  /* 아래쪽에 20px의 바깥쪽 여백을 줍니다. */
+  margin-bottom: 20px;
+}
+
+/* 'search-container' 내부의 텍스트 입력창에 적용될 스타일입니다. */
+.search-container input[type="text"] {
+  /* 너비를 부모 요소의 70%로 설정합니다. */
+  width: 70%;
+  /* 높이를 40px로 설정합니다. */
+  height: 40px;
+  /* 안쪽 여백을 10px로 설정합니다. */
+  padding: 10px;
+  /* 테두리를 2px 두께의 민트색(#7fffd4) 실선으로 설정합니다. */
+  border: 2px solid #7fffd4;
+  /* 모서리를 20px만큼 둥글게 만들어 알약 모양에 가깝게 합니다. */
+  border-radius: 20px;
+  /* 글자 크기를 1rem으로 설정합니다. */
+  font-size: 1rem;
+  /* 오른쪽 바깥쪽 여백을 10px 줍니다. (다른 요소가 옆에 올 경우를 대비) */
+  margin-right: 10px;
+  /* 클릭 시 기본으로 나타나는 외곽선(outline)을 제거합니다. */
+  outline: none;
+}
+
+/* ul 태그(검색 결과 목록)에 적용될 스타일입니다. */
+ul {
+  /* 리스트의 기본 마커(점)를 제거합니다. */
+  list-style-type: none;
+  /* 브라우저가 기본적으로 적용하는 안쪽 여백을 제거합니다. */
+  padding: 0;
+  /* 브라우저가 기본적으로 적용하는 바깥쪽 여백을 제거합니다. */
+  margin: 0;
+}
+
+/* li 태그(각 검색 결과 항목)에 적용될 스타일입니다. */
+li {
+  /* 안쪽 여백을 15px로 설정합니다. */
+  padding: 15px;
+  /* 위아래 10px, 좌우 0의 바깥쪽 여백을 주어 항목 간 간격을 만듭니다. */
+  margin: 10px 0;
+  /* 배경색을 매우 연한 회색(#f0f0f0)으로 설정합니다. */
+  background-color: #f0f0f0;
+  /* 모서리를 10px만큼 둥글게 만듭니다. */
+  border-radius: 10px;
+  /* 그림자 효과를 주어 각 항목이 떠 있는 것처럼 보이게 합니다. */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  /* 마우스 커서를 올렸을 때 손가락 모양으로 변경하여 클릭 가능함을 알립니다. */
+  cursor: pointer;
+}
